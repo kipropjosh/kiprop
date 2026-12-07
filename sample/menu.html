@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the sample menu at The Roots Restaurant.">
+  <title>Menu | The Roots Restaurant</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <!-- AI assistance: initial code structure drafted with ChatGPT; review, understand and adapt before submission. -->
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="container header-inner">
+    <a class="brand" href="index.html"><span class="brand-mark">R</span><span>The Roots <small>RESTAURANT</small></span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a class="active" href="menu.html">Menu</a><a href="about.html">Our Story</a><a href="contact.html">Contact & Reservations</a></nav>
+  </div></header>
+
+  <main id="main">
+    <section class="page-banner menu-banner"><div class="container"><p class="eyebrow">MADE FOR GOOD MOMENTS</p><h1>Our <em>menu</em></h1><p>Explore these sample dishes and use the meal planner to estimate your order.</p></div></section>
+    <section class="section-space"><div class="container">
+      <div class="section-heading"><div><p class="eyebrow">FIND SOMETHING DELICIOUS</p><h2>Explore the menu</h2></div><p class="muted menu-note">Prices below are illustrative only. Confirm actual menu items and prices with the restaurant.</p></div>
+      <div class="filter-bar" role="group" aria-label="Filter menu by category">
+        <button class="filter-button active" type="button" data-filter="all">All</button>
+        <button class="filter-button" type="button" data-filter="mains">Main meals</button>
+        <button class="filter-button" type="button" data-filter="sides">Sides</button>
+        <button class="filter-button" type="button" data-filter="drinks">Drinks</button>
+      </div>
+      <div class="menu-grid" id="menu-list">
+        <article class="menu-item" data-category="mains"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=85" alt="A plate of colourful cooked food"><div class="menu-item-info"><div><h3>Traditional meal</h3><p>A hearty plate inspired by local flavours.</p></div><strong>UGX 25,000</strong></div></article>
+        <article class="menu-item" data-category="mains"><img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=700&q=85" alt="Grilled chicken served with vegetables"><div class="menu-item-info"><div><h3>Grilled chicken</h3><p>Seasoned chicken served with a side.</p></div><strong>UGX 28,000</strong></div></article>
+        <article class="menu-item" data-category="mains"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=700&q=85" alt="Pizza topped with vegetables and cheese"><div class="menu-item-info"><div><h3>Sharing pizza</h3><p>A tasty option to enjoy with friends.</p></div><strong>UGX 30,000</strong></div></article>
+        <article class="menu-item" data-category="sides"><img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=700&q=85" alt="Golden potato chips in a serving basket"><div class="menu-item-info"><div><h3>Chips</h3><p>Crispy potato chips.</p></div><strong>UGX 8,000</strong></div></article>
+        <article class="menu-item" data-category="sides"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=85" alt="Fresh salad with leafy vegetables"><div class="menu-item-info"><div><h3>Fresh salad</h3><p>A fresh vegetable side.</p></div><strong>UGX 10,000</strong></div></article>
+        <article class="menu-item" data-category="drinks"><img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=700&q=85" alt="Cold fruit drink in a clear glass"><div class="menu-item-info"><div><h3>Fresh juice</h3><p>A chilled fruit refreshment.</p></div><strong>UGX 7,000</strong></div></article>
+      </div>
+    </div></section>
+
+    <section class="planner-section section-space"><div class="container planner-layout">
+      <div><p class="eyebrow">INTERACTIVE MEAL PLANNER</p><h2>Plan your order.</h2><p class="muted">Choose quantities to calculate an estimated total. This tool does not place an order or confirm availability.</p></div>
+      <div class="planner-card">
+        <div class="planner-row"><label for="meal-traditional">Traditional meal <span>UGX 25,000</span></label><input id="meal-traditional" class="meal-quantity" type="number" min="0" max="50" value="0" data-price="25000"></div>
+        <div class="planner-row"><label for="meal-chicken">Grilled chicken <span>UGX 28,000</span></label><input id="meal-chicken" class="meal-quantity" type="number" min="0" max="50" value="0" data-price="28000"></div>
+        <div class="planner-row"><label for="meal-pizza">Sharing pizza <span>UGX 30,000</span></label><input id="meal-pizza" class="meal-quantity" type="number" min="0" max="50" value="0" data-price="30000"></div>
+        <div class="planner-row"><label for="meal-chips">Chips <span>UGX 8,000</span></label><input id="meal-chips" class="meal-quantity" type="number" min="0" max="50" value="0" data-price="8000"></div>
+        <div class="planner-total"><span>Estimated total</span><strong id="meal-total" aria-live="polite">UGX 0</strong></div>
+        <p class="form-message" id="planner-message" aria-live="polite"></p>
+        <button class="button button-gold button-full" id="reset-planner" type="button">Reset quantities</button>
+      </div>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand brand-light" href="index.html"><span class="brand-mark">R</span><span>The Roots <small>RESTAURANT</small></span></a><p>Good food. Good company. Good memories.</p><div class="footer-links"><a href="index.html">Home</a><a href="about.html">Our story</a><a href="contact.html">Contact</a></div><small class="copyright">© <span class="year"></span> The Roots Restaurant. Student website project.</small></div></footer>
+</body>
+</html>

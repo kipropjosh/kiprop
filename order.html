@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PASCAL'S CANTEEN</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="images/Pascals Canteen Chef Emblem.png">
+</head>
+<body>
+    <header>
+        <!-- nav begins -->
+        <nav class="navbar">
+            <logo class="brand" href="index.html">PASCAL'S CARTEEN</logo>
+            <a href="index.html">Home</a>
+            <a href="items.html">Menu</a>
+            <a href="order.html">Order takeout</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <!-- nav ends -->
+    </header>
+    
+    <main>
+        <div class="welcome">
+            <h1>Order</h1>
+            <p>Welcome to our order page!</p>
+        </div>
+
+        <div class="order-form">
+            <form id="orderForm">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required><br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="item">Select Item:</label>
+                <select id="item" name="item" required>
+                    <option value="">--Please choose an item--</option>
+                    <option value="burger">Beef Burger</option>
+                    <option value="pizza">Pizza</option>
+                    <option value="chips">Chips</option>
+                    <option value="chicken">Fried Chicken</option>
+                    <option value="rolex">Rolex</option>
+                </select><br><br>
+
+                <label for="quantity">Quantity:</label>
+                <input type="number" id="quantity" name="quantity" min="1" required><br><br>
+
+                <input type="submit" value="Place Order">
+            </form>
+
+            <div id="order-result"></div>
+        </div>
+    </main>
+     
+    <script src="app.js"></script>
+    
+    
+</body>
+</html>
