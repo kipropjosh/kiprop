@@ -182,3 +182,19 @@ main > p {
         overflow-wrap: anywhere;
     }
 }
+
+/* VERY SMALL PHONES */
+@media screen and (max-width: 400px) {
+
+    .food-pics {
+        grid-template-columns: 1fr;
+    }
+
+    .food-pics img {
+        height: 220px;
+    }
+
+    .welcome h1 {
+        font-size: 20px;
+    }
+}
