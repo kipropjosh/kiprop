@@ -134,3 +134,51 @@ main > p {
      display: flex;
     justify-content: center;
 }    
+
+/* PHONE RESPONSIVENESS */
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        padding: 15px 10px;
+    }
+
+    .navbar .brand {
+        font-size: 21px;
+        margin-bottom: 5px;
+    }
+
+    .navbar a {
+        font-size: 16px;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    .welcome {
+        padding: 10px;
+    }
+
+    .welcome h1 {
+        font-size: 23px;
+        line-height: 1.4;
+    }
+
+    .food-pics {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .food-pics img {
+        height: 180px;
+    }
+
+    footer {
+        padding: 15px 8px;
+        font-size: 14px;
+        overflow-wrap: anywhere;
+    }
+}
